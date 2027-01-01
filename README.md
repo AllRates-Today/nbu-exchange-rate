@@ -32,55 +32,55 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-31 by National Bank of Ukraine — 45 rates. Updated 2026-12-31.</summary>
+<summary>Table as text: published 2027-01-01 by National Bank of Ukraine — 45 rates. Updated 2027-01-01.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | UAH | reference | 12.313 |
-| AUD | UAH | reference | 29.3093 |
-| AZN | UAH | reference | 26.5972 |
-| BDT | UAH | reference | 0.36123 |
-| CAD | UAH | reference | 31.3341 |
-| CHF | UAH | reference | 52.1044 |
-| CNY | UAH | reference | 6.7875 |
-| CZK | UAH | reference | 1.9591 |
-| DKK | UAH | reference | 6.4182 |
-| DZD | UAH | reference | 0.32234 |
-| EGP | UAH | reference | 0.8448 |
-| EUR | UAH | reference | 47.9788 |
-| GBP | UAH | reference | 57.4876 |
-| GEL | UAH | reference | 17.5124 |
-| HKD | UAH | reference | 5.7673 |
-| HUF | UAH | reference | 0.131923 |
-| IDR | UAH | reference | 0.0024463 |
-| ILS | UAH | reference | 13.6063 |
-| INR | UAH | reference | 0.48263 |
-| JPY | UAH | reference | 0.27835 |
-| KRW | UAH | reference | 0.033935 |
-| KZT | UAH | reference | 0.099817 |
-| LBP | UAH | reference | 0.000504 |
-| MDL | UAH | reference | 2.4104 |
-| MXN | UAH | reference | 2.2677 |
-| MYR | UAH | reference | 10.8422 |
-| NOK | UAH | reference | 4.5188 |
-| NZD | UAH | reference | 24.2232 |
-| PLN | UAH | reference | 10.8128 |
-| RON | UAH | reference | 8.9681 |
-| RSD | UAH | reference | 0.40863 |
-| SAR | UAH | reference | 12.049 |
-| SEK | UAH | reference | 4.2744 |
-| SGD | UAH | reference | 34.7445 |
-| THB | UAH | reference | 1.33099 |
-| TND | UAH | reference | 14.3625 |
-| TRY | UAH | reference | 0.8747 |
-| USD | UAH | reference | 45.2258 |
-| VND | UAH | reference | 0.0017422 |
-| XAG | UAH | reference | 1854.77 |
-| XAU | UAH | reference | 160276.58 |
-| XDR | UAH | reference | 59.9353 |
-| XPD | UAH | reference | 40772.16 |
-| XPT | UAH | reference | 62453.68 |
-| ZAR | UAH | reference | 2.5219 |
+| AED | UAH | reference | 12.3504 |
+| AUD | UAH | reference | 29.4168 |
+| AZN | UAH | reference | 26.6816 |
+| BDT | UAH | reference | 0.36141 |
+| CAD | UAH | reference | 31.4377 |
+| CHF | UAH | reference | 52.0641 |
+| CNY | UAH | reference | 6.8044 |
+| CZK | UAH | reference | 1.9618 |
+| DKK | UAH | reference | 6.4261 |
+| DZD | UAH | reference | 0.32353 |
+| EGP | UAH | reference | 0.848 |
+| EUR | UAH | reference | 48.0397 |
+| GBP | UAH | reference | 57.6548 |
+| GEL | UAH | reference | 17.562 |
+| HKD | UAH | reference | 5.7842 |
+| HUF | UAH | reference | 0.132073 |
+| IDR | UAH | reference | 0.0024571 |
+| ILS | UAH | reference | 13.5051 |
+| INR | UAH | reference | 0.48495 |
+| JPY | UAH | reference | 0.27911 |
+| KRW | UAH | reference | 0.034086 |
+| KZT | UAH | reference | 0.099505 |
+| LBP | UAH | reference | 0.000506 |
+| MDL | UAH | reference | 2.4098 |
+| MXN | UAH | reference | 2.2644 |
+| MYR | UAH | reference | 10.8541 |
+| NOK | UAH | reference | 4.5427 |
+| NZD | UAH | reference | 24.2089 |
+| PLN | UAH | reference | 10.814 |
+| RON | UAH | reference | 8.9805 |
+| RSD | UAH | reference | 0.4091 |
+| SAR | UAH | reference | 12.0829 |
+| SEK | UAH | reference | 4.282 |
+| SGD | UAH | reference | 34.8185 |
+| THB | UAH | reference | 1.32987 |
+| TND | UAH | reference | 14.4106 |
+| TRY | UAH | reference | 0.8751 |
+| USD | UAH | reference | 45.363 |
+| VND | UAH | reference | 0.0017444 |
+| XAG | UAH | reference | 1909.36 |
+| XAU | UAH | reference | 161425.1 |
+| XDR | UAH | reference | 60.0797 |
+| XPD | UAH | reference | 42495.04 |
+| XPT | UAH | reference | 65229.06 |
+| ZAR | UAH | reference | 2.5142 |
 
 </details>
 
